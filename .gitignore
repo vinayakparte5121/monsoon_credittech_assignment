@@ -1,0 +1,24 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Ignore test files
+test*
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+
+# Model/Data artifacts
+output_files/
+modeling_data/
+
+# Large raw dataset files
+data/senior_ds_test/data/train/
+data/senior_ds_test/data/test/
+
+# ZIP Files
+data/*.zip
